@@ -14,3 +14,17 @@
 - npm run lint
 - npm run format
 - npm run format:check
+
+## Структура проєкту
+
+- `index.html` — сторінка проєкту.
+- `src/main.js` — основний файл, який виводить результати.
+- `src/modules/environment.js` — функції для отримання інформації про браузер і перевірки підтримки технологій.
+
+## Використані технології
+
+- JavaScript (ES Modules)
+- HTML
+- ESLint
+- Prettier
+- Git та GitHub
