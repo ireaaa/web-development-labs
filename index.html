@@ -1,48 +1,50 @@
 
 <!DOCTYPE html>
 <html lang="uk">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Інформація про середовище</title>
-    <style>
-      body {
-        font-family: Arial, sans-serif;
-        max-width: 900px;
-        margin: 40px auto;
-        padding: 20px;
-        background-color: #f4f4f4;
-        color: #333;
-      }
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №2</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <header>
+    <h1>Лабораторна робота №2</h1>
+    <p>Дослідження системи типів та операторів JavaScript</p>
+  </header>
 
-      h1 {
-        text-align: center;
-      }
+  <main>
+    <section>
+      <h2>1. Аналіз типів даних</h2>
+      <div id="type-table"></div>
+    </section>
 
-      h2 {
-        margin-top: 30px;
-        color: #34495e;
-      }
+    <section>
+      <h2>2. Неявне приведення типів</h2>
+      <div id="coercion-table"></div>
+    </section>
 
-      table {
-        width: 100%;
-        border-collapse: collapse;
-        background-color: white;
-      }
+    <section>
+      <h2>3. Числові обчислення</h2>
+      <div id="numeric-results"></div>
+    </section>
 
-      td {
-        padding: 12px;
-        border: 1px solid #ddd;
-      }
+    <section>
+      <h2>4. Глибоке порівняння</h2>
+      <div id="comparison-results"></div>
+    </section>
 
-      tr:nth-child(even) {
-        background-color: #f0f0f0;
-      }
-    </style>
-  </head>
-  <body>
-    <h1>Інформація про середовище</h1>
+    <section>
+      <h2>5. Безпечний доступ до властивостей</h2>
+      <div id="safe-get-results"></div>
+    </section>
 
-    <script type="module" src="./src/main.js"></script>
-  </body>
+    <section>
+      <h2>6. Індивідуальне завдання №2</h2>
+      <div id="variant-results"></div>
+    </section>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
 </html>
